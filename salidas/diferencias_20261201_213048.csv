@@ -1,0 +1,6 @@
+﻿fecha_hora,zona,temperatura_c,estado_regla,estado_modelo,prob_alerta_modelo,coincide,lectura_opencv,confianza_opencv,origen
+2026-12-01 21:25:43,Almacenamiento,25.0,ALERTA,NORMAL,0.3787,NO,25.0,0.957,simulada
+2026-12-01 21:26:12,Recepción,25.0,ALERTA,NORMAL,0.3787,NO,25.0,0.956,simulada
+2026-12-01 21:26:35,Despacho,25.0,ALERTA,NORMAL,0.3787,NO,25.0,0.956,simulada
+2026-12-01 21:27:40,Recepción,25.0,ALERTA,NORMAL,0.3787,NO,25.0,0.958,simulada
+2026-12-01 21:29:09,Recepción,25.0,ALERTA,NORMAL,0.3787,NO,25.0,0.956,prueba
